@@ -1,0 +1,76 @@
+.home {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #635bff, #4b45c6);
+  color: white;
+  padding: 20px;
+}
+
+.home-content {
+  max-width: 700px;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.home h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.home h1 span {
+  color: #ffd700;
+}
+
+.home p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #e5e7eb;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 14px 28px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button.primary {
+  background: #ffffff;
+  color: #635bff;
+  font-weight: 600;
+}
+
+button.primary:hover {
+  transform: translateY(-2px);
+  background: #f3f4f6;
+}
+
+button.secondary {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+button.secondary:hover {
+  background: rgba(255, 255, 255, 0.15);
+}

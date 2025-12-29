@@ -1,0 +1,98 @@
+/* Global reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* App Layout */
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f6f9fc, #eef1f7);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  padding: 20px;
+}
+
+/* Heading */
+.App h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #32325d;
+  margin-bottom: 25px;
+}
+
+/* Checkout Card */
+.checkout-form {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(50, 50, 93, 0.15);
+  max-width: 420px;
+  width: 100%;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.checkout-form:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 40px rgba(50, 50, 93, 0.2);
+}
+
+/* Stripe Card Element */
+.StripeElement {
+  background-color: #f6f9fc;
+  padding: 14px 12px;
+  border-radius: 8px;
+  border: 1px solid #dfe3ec;
+}
+
+/* Button */
+button {
+  width: 100%;
+  margin-top: 22px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #6772e5, #5469d4);
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #5469d4, #4452c7);
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  background: #b6bce8;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Message */
+.message {
+  margin-top: 18px;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.message:before {
+  content: "";
+  display: block;
+  margin-bottom: 6px;
+}
+
+.message.success {
+  color: #2ecc71;
+}
+
+.message.error {
+  color: #e74c3c;
+}
